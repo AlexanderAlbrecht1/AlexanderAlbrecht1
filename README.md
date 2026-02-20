@@ -4,10 +4,10 @@
 
 ## About Me 🚀
 
-I'm a passionate trainee web developer. 
+I'm a passionate software engineerr. 
 I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
 
-- 🌱 Currently learning: Python -> Django 
+- 🌱 Currently learning: Java -> Quarkus 
 
 - 🌍 Languages: german, englisch
 
