@@ -7,7 +7,7 @@
 I'm a passionate software engineerr. 
 I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
 
-- 🌱 Currently learning: Java -> Quarkus 
+- 🌱 Currently learning: Backend
 
 - 🌍 Languages: german, englisch
 
