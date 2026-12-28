@@ -24,16 +24,36 @@ Software engineer focused on pragmatic web architecture, maintainable frontends,
 
 ---
 
+## Get in Touch 📬
+
+<div align="center">
+
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Alexander%20Albrecht-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexanderalbrecht1/)
+
+</div>
+
 ## Tech Stack & Badges 🧠
 
-> Die Icons unten sind ein erster Vorschlag auf Basis deines aktuellen Stands – sag gern Bescheid, wenn wir noch etwas ergänzen oder rauswerfen wollen.
 
 <div align="center">
 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=angular,ts,js,html,css,firebase,git,docker,linux,nginx&theme=dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=angular,ts,js,html,css,firebase,git,docker,linux,nginx&theme=light" />
-    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=angular,ts,js,html,css,firebase,git,docker,linux,nginx&theme=dark" />
+    <div align="center">
+
+  ![Angular](https://skillicons.dev/icons?i=angular)
+  ![TypeScript](https://skillicons.dev/icons?i=ts)
+  ![JavaScript](https://skillicons.dev/icons?i=js)
+  ![HTML](https://skillicons.dev/icons?i=html)
+  ![CSS](https://skillicons.dev/icons?i=css)
+  ![Firebase](https://skillicons.dev/icons?i=firebase)
+  ![Git](https://skillicons.dev/icons?i=git)
+  ![Docker](https://skillicons.dev/icons?i=docker)
+  ![Linux](https://skillicons.dev/icons?i=linux)
+  ![Nginx](https://skillicons.dev/icons?i=nginx)
+
+</div>
   </picture>
 
   <br /><br />
@@ -65,6 +85,7 @@ flowchart LR
     C --> D{"Feels Solid?"}
     D -- "No" --> B
     D -- "Yes" --> E["Ship, Measure, Iterate"]
+
 
 
 
