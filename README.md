@@ -26,11 +26,7 @@ Software engineer focused on pragmatic web architecture, maintainable frontends,
 
 <div align="center">
 
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/wakatime?username=65c5bf40-a2e3-46ca-978a-87ade5f35500&theme=tokyonight&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/wakatime?username=65c5bf40-a2e3-46ca-978a-87ade5f35500&theme=default&hide_border=true" />
-    <img alt="WakaTime Stats" src="https://github-readme-stats.vercel.app/api/wakatime?username=65c5bf40-a2e3-46ca-978a-87ade5f35500&theme=tokyonight&hide_border=true" />
-  </picture>
+  [![WakaTime](https://img.shields.io/badge/WakaTime-Coding%20Activity-2563EB?style=flat-square&logo=wakatime&logoColor=white)](https://wakatime.com/@65c5bf40-a2e3-46ca-978a-87ade5f35500)
 
 </div>
 
