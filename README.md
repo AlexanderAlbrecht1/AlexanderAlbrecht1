@@ -52,6 +52,7 @@ Software engineer focused on pragmatic web architecture, maintainable frontends,
   ![Docker](https://skillicons.dev/icons?i=docker)
   ![Linux](https://skillicons.dev/icons?i=linux)
   ![Nginx](https://skillicons.dev/icons?i=nginx)
+  ![Django](https://skillicons.dev/icons?i=django)
 
 </div>
   </picture>
@@ -65,7 +66,7 @@ Software engineer focused on pragmatic web architecture, maintainable frontends,
 </div>
 
 <details>
-  <summary><b>🔧 Workspace &amp; Setup (aufklappen)</b></summary>
+  <summary><b>🔧 Workspace &amp; Setup </b></summary>
   <br />
 
   - **Editors:** VS Code, IntelliJ IDEA
